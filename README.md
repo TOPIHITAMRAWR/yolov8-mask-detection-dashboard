@@ -8,6 +8,17 @@ MaskSense is a real-time mask detection dashboard that classifies individuals in
 
 **Use Case:** Facility monitoring, compliance tracking, and occupancy analysis in mask-required environments.
 
+## Screenshots
+
+**Dashboard Utama**
+![Dashboard Utama](images/dashboard.png)
+
+**Log Pelanggaran**
+![Log Pelanggaran](images/log_pelanggaran.png)
+
+**Deteksi Real-time**
+![Deteksi](images/screenshot.png)
+
 ## Key Features
 
 - **Real-Time Detection:** YOLOv8-based inference with multi-class classification
@@ -86,12 +97,16 @@ python app.py
 
 ## Project Structure
 
-```
+```text
 yolov8-mask-detection-dashboard/
 ├── app.py                      # Flask backend & inference pipeline
 ├── requirements.txt            # Python dependencies
 ├── best.pt                     # YOLOv8 trained model weights
 ├── README.md
+├── images/                     # Dashboard & detection screenshots
+│   ├── dashboard.png
+│   ├── log_pelanggaran.png
+│   └── screenshot.png
 ├── templates/
 │   └── index.html              # Dashboard web UI
 ├── static/
